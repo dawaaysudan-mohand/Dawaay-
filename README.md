@@ -35,3 +35,7 @@ Settings → Pages → Deploy from branch → `main` → `/ (root)` → Save.
 
 ## ملاحظة للتمويل
 الأرقام الظاهرة في الموقع هي **أهداف مقترحة للمرحلة التجريبية وليست نتائج محققة**.
+
+
+## GitHub upload layout
+The main web files are intentionally kept at repository root for simple GitHub Pages deployment: `index.html`, `style.css`, and `app.js`.
